@@ -1,0 +1,20 @@
+body {
+	background-color: #1a2a33;
+}
+main {
+	display: flex;
+}
+.PICKPLAYER1SMARK{
+    display: flex;
+}
+.CombinedOvaltwo {
+	display: flex;
+	width: 100%;
+	justify-content: space-between;
+	background-color: #1a2a33;
+}
+.Ovalcopy {
+	display: flex;
+	margin: auto;
+	background-color: #a8bfc9;
+}
